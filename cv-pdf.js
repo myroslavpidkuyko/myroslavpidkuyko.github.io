@@ -103,12 +103,23 @@
       return {x,rows,height:rows.reduce((total,row)=>total+row.step,0)};
     };
     for(const [heading,items] of sections){
+      const blocks=items.map(makeRow);
+      const subheadingSpace=items.map((it,i)=>it.subheading ? (i===0 ? 17 : 23) : 0);
+      // Keep a grouped section together when it fits on one fresh page.
+      if(subheadingSpace.some(Boolean)){
+        const total=37+blocks.reduce((sum,b,i)=>sum+subheadingSpace[i]+b.height+6,0);
+        if(y+total>edge && 66+total<=edge)nextPage();
+      }
       for(const [i,it] of items.entries()){
-        const block=makeRow(it);
-        const need=block.height+(i===0?37:0);
+        const block=blocks[i];
+        const need=block.height+(i===0?37:0)+subheadingSpace[i];
         if(y+need>edge && y>68)nextPage();
         if(i===0){
           y+=15;type(13.5,'bold',ink);line(heading,left,y);rule(y+6);y+=22;
+        }
+        if(it.subheading){
+          y+=subheadingSpace[i]-17;
+          type(11.5,'bold',accent);line(it.subheading,left,y);y+=17;
         }
         if(it.date){type(9.5,'normal',muted);line(String(it.date),left,y);}
         for(const row of block.rows){
