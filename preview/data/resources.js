@@ -6,8 +6,8 @@ window.RESOURCES = [
     "description": "The working paper explains how to incorporate effective tax and benefit schedules for all 27 EU countries and the euro area into quantitative models.",
     "paper": "eu-tax-benefit",
     "links": {
-      "JRC working paper": "https://publications.jrc.ec.europa.eu/repository/handle/JRC148945",
-      "Paper (PDF)": "papers/eu-tax-benefit.pdf"
+      "Paper (PDF)": "papers/eu-tax-benefit.pdf",
+      "JRC WP 11/2026 (PDF)": "papers/jrc148945.pdf"
     }
   },
   {

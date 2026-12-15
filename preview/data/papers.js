@@ -1,4 +1,5 @@
-// Add one object per paper. Groups: published, working, progress, earlier. A numeric featured value controls homepage order.
+// Groups: published, working, progress, earlier. A numeric featured value controls homepage order.
+// Journal links go on the title. Paper (PDF) and editions go below it. Replication goes to Data & code.
 window.PAPERS = [
   {
     "id": "consumption-taxes",
@@ -15,9 +16,10 @@ window.PAPERS = [
     "links": {
       "Journal": "https://doi.org/10.1086/745265",
       "Paper (PDF)": "papers/taxing-consumption.pdf",
-      "Replication": "https://doi.org/10.7910/DVN/EEOQFC",
-      "Working paper": "https://doi.org/10.53479/34646",
-      "Earlier draft": "papers/taxing-consumption-2023.pdf"
+      "Replication": "https://doi.org/10.7910/DVN/EEOQFC"
+    },
+    "editions": {
+      "Banco de España WP 2331": "papers/dt2331e.pdf"
     }
   },
   {
@@ -31,9 +33,11 @@ window.PAPERS = [
     "abstract": "We use microsimulation for 21 European countries to measure how nominal income growth changes tax liabilities. We separate the roles of brackets, credits and deductions, then compare actual reforms with income growth between 2019 and 2023. Indexation and other policy changes offset fiscal drag to different degrees across countries and income groups.",
     "links": {
       "Journal": "https://doi.org/10.1016/j.euroecorev.2026.105275",
-      "Paper (PDF)": "papers/fiscal-drag.pdf",
-      "Banco de España": "https://doi.org/10.53479/41507",
-      "ECB paper": "papers/fiscal-drag-ecb.pdf"
+      "Paper (PDF)": "papers/fiscal-drag.pdf"
+    },
+    "editions": {
+      "Banco de España WP 2545": "papers/dt2545e.pdf",
+      "ECB WP 3136": "papers/fiscal-drag-ecb.pdf"
     }
   },
   {
@@ -46,10 +50,11 @@ window.PAPERS = [
     "finding": "Inflation cost poorer households a larger share of their purchasing power in 2022. Fiscal relief narrowed that gap.",
     "abstract": "Using household expenditure data and microsimulation, we compare Germany, France, Italy, Spain, Portugal and Greece. The distribution of losses depends on what households buy and on national price increases. Broad measures cushioned losses but absorbed substantial fiscal resources because they also benefited better-off households.",
     "links": {
-      "Journal": "https://doi.org/10.1111/roiw.12713",
-      "ECB paper": "papers/inflation-ecb.pdf",
-      "Banco de España": "papers/inflation-bde.pdf",
-      "SUERF brief 822 (PDF)": "papers/suerf-822.pdf"
+      "Journal": "https://doi.org/10.1111/roiw.12713"
+    },
+    "editions": {
+      "ECB Occasional Paper 330": "papers/inflation-ecb.pdf",
+      "Banco de España Occasional Paper 2418": "papers/inflation-bde.pdf"
     }
   },
   {
@@ -63,9 +68,10 @@ window.PAPERS = [
     "abstract": "We estimate a US life-cycle model in which households choose how much to save and whether to run a business. Entrepreneurs with high returns expand investment after a tax cut. As capital shifts towards more productive firms, economy-wide productivity increases and workers share in the gains through wages.",
     "links": {
       "Journal": "https://doi.org/10.1016/j.jmoneco.2023.09.001",
-      "Paper (PDF)": "papers/marginal-tax-rates.pdf",
-      "Appendix": "papers/marginal-tax-rates-appendix.pdf",
-      "Working paper": "https://repositorio.bde.es/handle/123456789/16491"
+      "Paper (PDF)": "papers/marginal-tax-rates.pdf"
+    },
+    "editions": {
+      "Banco de España WP 2116": "papers/dt2116e.pdf"
     }
   },
   {
@@ -80,8 +86,10 @@ window.PAPERS = [
     "links": {
       "Journal": "https://doi.org/10.1007/s13209-023-00292-0",
       "Paper (PDF)": "papers/carbon-intensity.pdf",
-      "Replication": "https://doi.org/10.5281/zenodo.8396489",
-      "Banco de España": "papers/carbon-bde.pdf"
+      "Replication": "https://doi.org/10.5281/zenodo.8396489"
+    },
+    "editions": {
+      "Banco de España Occasional Paper 2309": "papers/carbon-bde.pdf"
     }
   },
   {
@@ -96,9 +104,10 @@ window.PAPERS = [
     "links": {
       "Journal": "https://doi.org/10.1016/j.red.2022.11.005",
       "Paper (PDF)": "papers/housing-credit.pdf",
-      "Appendix": "papers/housing-credit-appendix.pdf",
-      "Replication": "https://ideas.repec.org/c/red/ccodes/21-100.html",
-      "Working paper": "https://repositorio.bde.es/handle/123456789/10145"
+      "Replication": "https://ideas.repec.org/c/red/ccodes/21-100.html"
+    },
+    "editions": {
+      "Banco de España WP 1940": "papers/dt1940e.pdf"
     }
   },
   {
@@ -111,8 +120,10 @@ window.PAPERS = [
     "finding": "Differences in spending patterns expose low-income households in Spain to higher inflation.",
     "abstract": "We combine the Spanish Household Budget Survey with changes in prices between 2006 and 2021 to construct household-level inflation rates. We document how inflation varies with income, household size and the age and education of the main earner.",
     "links": {
-      "Journal": "https://doi.org/10.32796/ice.2022.929.7530",
-      "Banco de España": "papers/inflation-spain.pdf"
+      "Journal": "https://doi.org/10.32796/ice.2022.929.7530"
+    },
+    "editions": {
+      "Banco de España Occasional Paper 2307": "papers/inflation-spain.pdf"
     }
   },
   {
@@ -129,8 +140,10 @@ window.PAPERS = [
     "finding": "We map gross to disposable income by household type across all 27 EU countries.",
     "abstract": "We apply 2022 tax and benefit rules to EU-SILC households using EUROMOD. The resulting functions capture how personal taxes, social insurance contributions and benefits vary with earnings, marital status and children. Researchers can use them to compare fiscal systems within one macroeconomic model and re-estimate the functions after a reform.",
     "links": {
-      "JRC working paper": "https://publications.jrc.ec.europa.eu/repository/handle/JRC148945",
       "Paper (PDF)": "papers/eu-tax-benefit.pdf"
+    },
+    "editions": {
+      "JRC WP 11/2026": "papers/jrc148945.pdf"
     }
   },
   {
@@ -145,11 +158,10 @@ window.PAPERS = [
     "date": "November 2026",
     "finding": "In our model, targeted transfers yield about twice the welfare gain of equal-cost VAT cuts.",
     "abstract": "We compare two forms of fiscal relief during the 2021–23 inflation surge. Our model allows households to adjust their spending, saving and labour supply. Pensioners and wealthier households gain most from temporary VAT cuts on food and energy. Expanding means-tested transfers spreads the gains more evenly across households.",
-    "links": {
-      "Paper (PDF)": "papers/cost-of-living-bde.pdf",
-      "Earlier draft": "papers/cost-of-living.pdf",
-      "JRC working paper": "https://publications.jrc.ec.europa.eu/repository/handle/JRC146789",
-      "DOI": "https://doi.org/10.53479/44925"
+    "links": {},
+    "editions": {
+      "Banco de España WP 2642": "papers/cost-of-living-bde.pdf",
+      "JRC WP 08/2026": "papers/jrc146789.pdf"
     }
   },
   {
@@ -163,9 +175,10 @@ window.PAPERS = [
     "finding": "The effect of public investment on output depends on how governments divide spending between structures, equipment and intellectual property.",
     "abstract": "We study the productivity of different forms of public capital in a New Keynesian model. Treating investment as a single category understates the contribution of public capital to private output. Accounting for the composition of investment roughly doubles both the optimal level of investment and the output multiplier in the model.",
     "links": {
-      "Paper (PDF)": "papers/public-investment.pdf",
-      "Banco de España": "https://doi.org/10.53479/38897",
-      "SUERF brief 1105 (PDF)": "papers/suerf-1105.pdf"
+      "Paper (PDF)": "papers/public-investment.pdf"
+    },
+    "editions": {
+      "Banco de España WP 2501": "papers/dt2501e.pdf"
     }
   },
   {
@@ -178,8 +191,10 @@ window.PAPERS = [
     "finding": "Tighter credit and changes in income dynamics explain much of the decline in homeownership among younger Spanish households.",
     "abstract": "We estimate a life-cycle model of housing, rent, mortgages and income risk to understand the Spanish housing boom and bust. Counterfactual simulations separate the effects of credit standards and household income changes on housing tenure, consumption and rents relative to house prices.",
     "links": {
-      "Paper (PDF)": "papers/housing-bust.pdf",
-      "Banco de España": "https://doi.org/10.53479/37293"
+      "Paper (PDF)": "papers/housing-bust.pdf"
+    },
+    "editions": {
+      "Banco de España WP 2424": "papers/dt2424e.pdf"
     }
   },
   {
