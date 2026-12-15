@@ -150,6 +150,10 @@
       ${it.detail?`<div>${it.authors ? 'with '+authorNames(it.authors) : esc(it.detail)}</div>`:''}
       ${it.note?`<div class="cv-note">${esc(it.note)}</div>`:''}</div></div>`;
   }
+  function cvItem(it) {
+    const heading=it.subheading ? `<h3 class="cv-subheading">${esc(it.subheading)}</h3>` : '';
+    return heading + (it.link?.startsWith('cv.html#') ? course(it) : row(it));
+  }
   function resume() {
     return `<div class="heading-row">${title('Curriculum vitae')}
       <button class="button" id="download" type="button">Download CV (PDF)</button></div>
@@ -157,8 +161,8 @@
       <div class="contact-cv"><h2>${esc(p.name)}</h2><p>${esc(p.position)}, ${esc(p.institution)}</p>
       <p>${esc(p.unit)} · ${esc(p.address.join(', '))}</p>${anchor(mail,p.email)}</div>
       <div class="heading-row cv-tools"><span>Updated ${esc(cv.updated)}</span><button class="plain" id="expand">Expand all sections</button></div>
-      ${cvSections.map(([name,items],idx)=>`<details class="cv-section" ${idx<3?'open':''}>
-      <summary>${esc(name)}</summary>${items.map(it=>it.link?.startsWith("cv.html#")?course(it):row(it)).join('')}</details>`).join('')}`;
+      ${cvSections.map(([name,items,id],idx)=>`<details class="cv-section"${id?` id="${esc(id)}"`:''}${idx<3?' open':''}>
+      <summary>${esc(name)}</summary>${items.map(cvItem).join('')}</details>`).join('')}`;
   }
   function course({date,title:name,detail,link}) {
     const id=link?.split('#')[1];
@@ -215,6 +219,7 @@
     if(id==='download' && page==='cv') { find(id).focus({preventScroll:true}); return; }
     const target=find(id);
     if(!target) return;
+    if(target.classList.contains('cv-section')) target.open=true;
     if(target.classList.contains('syllabus')){
       target.closest('.cv-section').open=true;
       target.querySelector('details').open=true;

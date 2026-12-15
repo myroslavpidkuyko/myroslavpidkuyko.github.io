@@ -117,6 +117,8 @@ details[open]>summary:after{transform:rotate(225deg);margin-top:.42rem}
 .cv-section>summary:hover,.cv-section[open]>summary{color:var(--accent)}
 .cv-section[open]{padding-bottom:.95rem}
 .cv-section[open]>summary{padding-bottom:.45rem}
+.cv-subheading{font-size:1.16rem;color:var(--accent);margin-top:.85rem;break-after:avoid}
+.cv-row+.cv-subheading{border-top:1px solid var(--rule);padding-top:1.65rem}
 .contact-grid{display:grid;grid-template-columns:1.35fr 1fr;gap:2.25rem;margin-top:3rem;padding-top:2.35rem;border-top:1px solid var(--rule)}
 .contact-grid p,address{font-style:normal;margin:1.15rem 0;line-height:1.8}
 .contact-grid .links{margin-top:1.9rem}
@@ -183,6 +185,7 @@ details[open]>summary:after{transform:rotate(225deg);margin-top:.42rem}
   summary{break-after:avoid}
   summary:after{display:none}
   .cv-section>summary{font-size:14pt;padding:8pt 0}
+  .cv-subheading,.cv-row+.cv-subheading{font-size:11pt;margin-top:3pt;padding-top:5pt}
 }
 
 .syllabus details{max-width:45rem;margin-top:.5rem}

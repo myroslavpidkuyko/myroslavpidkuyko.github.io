@@ -21,6 +21,11 @@
   }
   const group = key => works(papers.filter(paper => paper.group === key));
   const service = entries => entries.map(([title, detail]) => ({title, detail}));
+  // Keep each role heading with its first course on screen and across PDF page breaks.
+  const teaching = c.teaching.flatMap(({role, courses}) =>
+    courses.map(([date, title, detail, link], index) => ({
+      date, title, detail, link, subheading: index === 0 ? role : ''
+    })));
   const sections = [
     ['Employment', rows(c.employment)],
     ['Education', rows(c.education)],
@@ -29,8 +34,7 @@
     ['Working papers', group('working')],
     ['Policy contributions', works(policy)],
     ['Work in progress', group('progress')],
-    ...c.teaching.map(({role, courses}) => ['Teaching · ' + role,
-      courses.map(([date, title, detail, link]) => ({date, title, detail, link}))]),
+    ['Teaching', teaching, 'teaching'],
     ['Research experience', rows(c.research)],
     ['Awards, scholarships and grants', rows(c.awards)],
     ['Seminars and conferences', c.talks.map(([date, detail]) => ({date, detail}))],
