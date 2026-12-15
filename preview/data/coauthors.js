@@ -25,7 +25,7 @@ window.COAUTHORS = {
   "Frédérique Savignac": "https://www.banque-france.fr/index.php/en/frederique-savignac",
   "Gabriel Jiménez": "https://cepr.org/about/people/gabriel-jimenez",
   "Glenn Abela": "https://www.centralbankmalta.org/en/cbm-res-008",
-  "Hannes Serruys": "https://dialnet.unirioja.es/servlet/autor?codigo=6273718",
+  "Hannes Serruys": "",
   "Henrique S. Basso": "https://sites.google.com/site/hsbasso/home",
   "Ian Debattista": "https://www.centralbankmalta.org/cbm-res-010",
   "Johannes Simeon Bischl": "https://www.eui.eu/people?id=simeon-bischl",
