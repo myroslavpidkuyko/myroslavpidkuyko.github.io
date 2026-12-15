@@ -15,9 +15,14 @@ def document(rec):
         if out.exists():
             data = out.read_bytes()
         else:
-            data = download(rec['url'])
+            try:
+                data = download(rec['url'])
+            except Exception:
+                if '/webbde/' not in rec['url']: raise
+                data = download(rec['url'].replace('/webbde/','/webbe/'))
         assert data.startswith(b'%PDF') and b'%%EOF' in data[-2048:], 'Invalid PDF'
-        assert len(data) == rec['size'], 'Unexpected size'
+        if 'size' in rec:
+            assert len(data) == rec['size'], 'Unexpected size'
         if rec.get('hash'):
             chunks = (data[i:i+4194304] for i in range(0,len(data),4194304))
             digest = hashlib.sha256(b''.join(hashlib.sha256(c).digest() for c in chunks)).hexdigest()

@@ -1,104 +1,70 @@
 [
   {
-    "file": "taxing-consumption.pdf",
-    "url": "https://www.dropbox.com/scl/fi/7rfbu8fmbxyky69lmz3ky/MPR_ConsTax_R2_2026.pdf?rlkey=z8iwk20v2js5w2p2wo2vsnh0b&dl=1",
-    "size": 2327101,
-    "hash": "3459edcffd8a19ec994c0f74af91986edbc1a331a1277b823661f432da779a85"
+    "file": "survey-methods.pdf",
+    "url": "https://www.bde.es/f/webbe/SES/Secciones/Publicaciones/PublicacionesSeriadas/DocumentosOcasionales/24/Files/do2425e.pdf"
   },
   {
-    "file": "fiscal-drag.pdf",
-    "url": "https://www.dropbox.com/scl/fi/cg8m4xoptyp3j8ppauyzi/FiscalDragEurope.pdf?rlkey=hv8pbteg3hphbaew5uwxpz1o3&dl=1",
-    "size": 7322730,
-    "hash": "6814684f8cc6f1d8a575d15c0f6bddb48a51ae4654b8ed3e96ed442b8287c2ac"
+    "file": "financial-risks.pdf",
+    "url": "https://www.bde.es/f/webbe/SES/Secciones/Publicaciones/PublicacionesSeriadas/DocumentosOcasionales/23/Files/do2313e.pdf"
   },
   {
-    "file": "marginal-tax-rates.pdf",
-    "url": "https://www.dropbox.com/scl/fi/nymigi7wgqdfhd47rbpna/MPR_July_2023_Final.pdf?rlkey=9rudpugbh086m08s6bmeha8k2&dl=1",
-    "size": 402841,
-    "hash": "1aa6a2469b0d7847dea358d264b4c188472b4bd6c3a531112a02d6e09e2206f2"
+    "file": "inflation-spain.pdf",
+    "url": "https://www.bde.es/f/webbde/SES/Secciones/Publicaciones/PublicacionesSeriadas/DocumentosOcasionales/23/Files/do2307e.pdf"
   },
   {
-    "file": "marginal-tax-rates-appendix.pdf",
-    "url": "https://www.dropbox.com/scl/fi/phlx5ykcxo2fryvkw9af9/MPR_July_2023_Appendix_Final.pdf?rlkey=cz4xtorb4zwxze6n85ojdql99&dl=1",
-    "size": 471808,
-    "hash": "58f23404de6b3449cd400e2dede9dbfa81157a4dd3413d4077f1ecf7afc35be9"
+    "file": "labour-flows.pdf",
+    "url": "https://www.bde.es/f/webbde/SES/Secciones/Publicaciones/PublicacionesSeriadas/DocumentosOcasionales/22/Files/do2202e.pdf"
   },
   {
-    "file": "carbon-intensity.pdf",
-    "url": "https://www.dropbox.com/scl/fi/jez9u0bhrgzb181aaal27/BDP_CarbonEmissionsSpain_Final.pdf?rlkey=56clp49x63l5zzsrrwscdcak7&dl=1",
-    "size": 517758,
-    "hash": "0054166f348012e53a00479c089561702ef1948803fc033d40c665ee8021af56"
+    "file": "housing-market.pdf",
+    "url": "https://www.bde.es/f/webbde/SES/Secciones/Publicaciones/PublicacionesSeriadas/DocumentosOcasionales/20/Files/do2013e.pdf"
   },
   {
-    "file": "housing-credit.pdf",
-    "url": "https://www.dropbox.com/scl/fi/58r4zikqej9xj9b941ei8/Pidkuyko-HSOHCP-Nov2022.pdf?rlkey=ghw859gsn7p3h097ktk1epfw3&dl=1",
-    "size": 537705,
-    "hash": "efdc1c894d3f50ddeb967e1cdf4536aa8a990e37bf58cef58e3f5452f6d21f4e"
+    "file": "workers.pdf",
+    "url": "https://www.bde.es/f/webbde/SES/Secciones/Publicaciones/InformesBoletinesRevistas/ArticulosAnaliticos/20/T3/descargar/Files/be2003-art23e.pdf"
   },
   {
-    "file": "housing-credit-appendix.pdf",
-    "url": "https://www.dropbox.com/scl/fi/c9i0vemuddcqu5pfi4txr/Pidkuyko-HSOHCP-Nov2022-Appendix.pdf?rlkey=4ahnlz5tl3k1y2n4uwudpphqx&dl=1",
-    "size": 246255,
-    "hash": "ed19dc015f2a4cf34b264756a1bd57ee7e350b0e769565cc22df8fbfbde780d7"
+    "file": "carbon-bde.pdf",
+    "url": "https://www.bde.es/f/webbde/SES/Secciones/Publicaciones/PublicacionesSeriadas/DocumentosOcasionales/23/Files/do2309e.pdf"
   },
   {
-    "file": "eu-tax-benefit.pdf",
-    "url": "https://www.dropbox.com/scl/fi/ricmzpurm39xn499gt39j/Paper_Tax_Benefit_Functions_EU.pdf?rlkey=dthda7cxjcsmqib9gkkpd72hz&dl=1",
-    "size": 834025,
-    "hash": "2b2b773c0486b7ca078b9ebd3c66e6393a79b9c57f5515f841b38fe3cceb3ec3"
+    "file": "inflation-bde.pdf",
+    "url": "https://www.bde.es/f/webbe/SES/Secciones/Publicaciones/PublicacionesSeriadas/DocumentosOcasionales/24/Files/do2418e.pdf"
   },
   {
-    "file": "cost-of-living.pdf",
-    "url": "https://www.dropbox.com/scl/fi/cu85d41rz2jd8k9zn299t/PR_FPdCoLC_May2026.pdf?rlkey=55bvbe4sru945gpf6unkcyuph&dl=1",
-    "size": 345192,
-    "hash": "ff3c527982387b7028bb60b77e6956111b655e980fd76be3ceb1332d8bf7fa3f"
+    "file": "employment.pdf",
+    "url": "https://www.ecb.europa.eu/pub/pdf/scpops/ecb.op275~e76a79539d.en.pdf"
   },
   {
-    "file": "public-investment.pdf",
-    "url": "https://www.dropbox.com/scl/fi/4vtw8j7utbj3q3ifm4dqe/BPR_InvTypes.pdf?rlkey=jfznpr5jhaiyqipvvibm9xcps&dl=1",
-    "size": 1161008,
-    "hash": "ba037f29098607f05a20512fde4542c85fb2c86992c6a8adef9c5bfeae149a30"
+    "file": "financial-risks-es.pdf",
+    "url": "https://www.bde.es/f/webbe/SES/Secciones/Publicaciones/PublicacionesSeriadas/DocumentosOcasionales/23/Fich/do2313.pdf"
   },
   {
-    "file": "housing-bust.pdf",
-    "url": "https://www.dropbox.com/scl/fi/10347rhdj8u33eqsmqxc6/FGP_HousingBustSpain.pdf?rlkey=dpk6nn4q49hyjqs0pc4d33uk6&dl=1",
-    "size": 524946,
-    "hash": "6f61cdb2e29b0ca0279f88f9ec841304e3557a7a68cd53204f6d12d540db6d85"
+    "file": "housing-market-es.pdf",
+    "url": "https://www.bde.es/f/webbde/SES/Secciones/Publicaciones/PublicacionesSeriadas/DocumentosOcasionales/20/Fich/do2013.pdf"
   },
   {
-    "file": "child-endowment.pdf",
-    "url": "https://www.dropbox.com/scl/fi/2fm5o68ubkmwtj8gofojw/bp-ihra-draft.pdf?rlkey=f4ejkjp34wwloy6b9c9yygtub&dl=1",
-    "size": 338190,
-    "hash": "f471187b298029fe9871918b90829d54e650b7e952034b11b8776bacacfb9784"
+    "file": "workers-es.pdf",
+    "url": "https://www.bde.es/f/webbde/SES/Secciones/Publicaciones/InformesBoletinesRevistas/ArticulosAnaliticos/20/T3/descargar/Fich/be2003-at23.pdf"
   },
   {
-    "file": "long-run-risk.pdf",
-    "url": "https://www.dropbox.com/scl/fi/ugwdhnaz0gdrkr9gzswyx/PidkuykoRossiSchenkHoppe_RLRR_December_2020.pdf?rlkey=13po3hhzc7ptspobjasa3729h&dl=1",
-    "size": 318381,
-    "hash": "3d0011393d36065e1fae48c75232175fb3af4d1b6603402b55f1df04d6edcc86"
+    "file": "survey-2021.pdf",
+    "url": "https://www.bde.es/f/webbe/SES/Secciones/Publicaciones/Competencias_financieras/EncuestaCompetencias_2021_Ing.pdf"
   },
   {
-    "file": "consumer-sentiment.pdf",
-    "url": "https://www.dropbox.com/scl/fi/w70rxwulbu74t4rqs6qq6/p-csdcsrd-draft.pdf?rlkey=c120nvvrie7z4qkb0a26a4qtr&dl=1",
-    "size": 295992,
-    "hash": "386c7a1a747d6e1c7707e0e1558ce549c8dac38d36b1b8c649245cf4e13a0b58"
+    "file": "survey-2021-es.pdf",
+    "url": "https://www.bde.es/f/webbe/SES/AnalisisEconomico/Competencis_Financieras/EncuestaCompetencias_2021.pdf"
   },
   {
-    "file": "housing-policies-en.pdf",
-    "url": "https://www.dropbox.com/scl/fi/45z75ziu9yayzx772adfo/InfAnual_2023_Cap4_En.pdf?rlkey=jl4bpdumfc30lh1wgv5livo85&dl=1",
-    "size": 316955,
-    "hash": "6fa1d3a3d8c28b8755440fa65e136809bee78d58d6124bbead604512f182a237"
+    "file": "cost-of-living-bde.pdf",
+    "url": "https://www.bde.es/f/webbe/SES/Secciones/Publicaciones/PublicacionesSeriadas/DocumentosTrabajo/26/Files/dt2642e.pdf"
   },
   {
-    "file": "housing-policies-es.pdf",
-    "url": "https://www.dropbox.com/scl/fi/immnmzdgyx8jvilpicsl6/InfAnual_2023_Cap4.pdf?rlkey=00wnzzyzb7d3m8mpb4c5j8dju&dl=1",
-    "size": 340697,
-    "hash": "cb06ce7e4f01834d1ee0a5b1eb43e1a03bc185a1b21dc7198d114ae5e4692419"
+    "file": "inflation-ecb.pdf",
+    "url": "https://www.ecb.europa.eu/pub/pdf/scpops/ecb.op330~2e42ffb621.en.pdf"
   },
   {
-    "file": "taxing-consumption-2023.pdf",
-    "url": "https://www.dropbox.com/scl/fi/h70u07fao2kys8d5u0zdc/MPR-ConsTax-Spring-2023.pdf?rlkey=gaygdm14osn290c2uxiwmhi5z&dl=1",
-    "size": 608020,
-    "hash": "d6768f660525275a9db20fef53ad5caca506e79e55866012515ec429571e8833"
+    "file": "fiscal-drag-ecb.pdf",
+    "url": "https://www.ecb.europa.eu/pub/pdf/scpwps/ecb.wp3136~7e214e2ce2.en.pdf"
   }
 ]

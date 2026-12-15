@@ -1,4 +1,4 @@
-name: Import verified public PDFs and portrait
+name: Import the authors’ public institutional papers
 on:
   push:
     branches: [academic-redesign]
