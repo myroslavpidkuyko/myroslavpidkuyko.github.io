@@ -85,7 +85,7 @@ body[data-page=index] main{padding-block:0 1.5rem}
 .list h3{font-size:1.32rem}
 .list .publication{margin:.5rem 0 .3rem}
 .authors,.cv-note{color:var(--muted);font-size:1rem;margin-top:.4rem}
-.authors p{margin:.55rem 0;max-width:85ch}
+.authors{text-wrap:pretty}
 .finding,.split p{margin-top:.8rem;max-width:78ch}
 .entry .links{margin-top:.95rem;row-gap:.6rem}
 summary{list-style:none;color:var(--accent);font-size:1rem;font-weight:700;display:flex;align-items:center;gap:.8rem;width:fit-content;padding:.15rem 0}
@@ -94,7 +94,6 @@ summary:after{content:"";width:.43rem;height:.43rem;border:solid currentColor;bo
 details[open]>summary:after{transform:rotate(225deg);margin-top:.42rem}
 .coauthor{font-weight:400;text-decoration-color:var(--rule);text-underline-offset:.18em}
 .coauthor:hover,.coauthor:focus-visible{text-decoration-color:currentColor}
-.authors summary{font-weight:400;color:var(--muted)}
 .abstract{margin-top:.85rem}
 .abstract p{border-left:3px solid var(--accent);background:var(--wash);padding:1.05rem 1.3rem;max-width:79ch;margin-top:.5rem}
 .split:first-of-type{margin-top:2.8rem;border-top:1px solid var(--rule)}

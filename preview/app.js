@@ -59,9 +59,7 @@
   }
   function credit(authors) {
     if (!authors) return '';
-    if (authors.length<158) return `<p class="authors">with ${authorNames(authors)}</p>`;
-    return `<details class="authors"><summary>with ${esc(authors.split(',')[0])} and co-authors</summary>
-      <p>${authorNames(authors)}</p></details>`;
+    return `<p class="authors">with ${authorNames(authors)}</p>`;
   }
   function itemLinks(item) {
     const links={...item.links};
