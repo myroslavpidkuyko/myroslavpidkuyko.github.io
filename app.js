@@ -37,6 +37,20 @@
   document.addEventListener('click', e => { if (!mast.contains(e.target)) toggleMenu(false); });
   find('footer').innerHTML = `<div>© ${new Date().getFullYear()} ${esc(p.name)}<span class="location"> · ${esc(p.city)}</span></div>
     ${linkRow({'Email':mail,'Google Scholar':p.scholar})}`;
+  // Published titles open their journal. Other titles can fall back to the research entry.
+  function paperTitle(item,label=item.title,fallback='') {
+    const journal=item.links?.Journal;
+    return journal ? anchor(journal,label,'journal-title') : anchor(fallback,label);
+  }
+  function paperDownloads(item) {
+    const files={};
+    function add(label,path) {
+      if(/^papers\/[\w/-]+\.pdf$/i.test(path)) files[label]=path;
+    }
+    add('PDF',item.links?.['Paper (PDF)']);
+    for(const [series,path] of Object.entries(item.editions||{})) add(series+' (PDF)',path);
+    return linkRow(files);
+  }
   function home() {
     const featured = papers.filter(a=>a.featured).sort((a,b)=>a.featured-b.featured);
     return `<section class="intro">
@@ -51,7 +65,7 @@
     ${featured.map(it => `<article class="feature">
       <div class="meta"><strong>${esc(it.status || it.homeVenue || it.venue || groups[it.group])}</strong>
       <span>${esc(it.status ? it.homeVenue||it.venue : it.date||it.year)}</span></div>
-      <div><h3>${anchor(workPath(it.id), it.shortTitle||it.title)}</h3>
+      <div><h3>${paperTitle(it,it.shortTitle||it.title,workPath(it.id))}</h3>
       <p>${esc(it.finding)}</p></div></article>`).join('')}</section>`;
   }
   function authorNames(authors) {
@@ -61,7 +75,7 @@
     if (!authors) return '';
     return `<p class="authors">with ${authorNames(authors)}</p>`;
   }
-  function itemLinks(item) {
+  function policyLinks(item) {
     const links={...item.links};
     if (item.related) links['Related research']=workPath(item.related);
     if(media.some(m=>m.work===item.id && m.kind!=='Research commentary')) links['Media coverage']='media.html#'+item.id;
@@ -72,9 +86,9 @@
     const meta = [item.status, item.venue, item.year].filter(Boolean).join(' · ');
     return `<article class="entry" id="${esc(item.id)}" data-match>
       ${meta?`<p class="publication">${esc(meta)}</p>`:''}
-      <h3>${esc(item.title)}</h3>${credit(item.authors)}
+      <h3>${paperTitle(item)}</h3>${credit(item.authors)}
       ${item.finding?`<p class="finding">${esc(item.finding)}</p>`:''}
-      ${itemLinks(item)}
+      ${paperDownloads(item)}
       ${item.abstract?`<details class="abstract"><summary>Research summary</summary><p>${esc(item.abstract)}</p></details>`:''}
     </article>`;
   }
@@ -100,7 +114,7 @@
       `<section class="collection list">${policy.map(it => `<article class="entry" id="${esc(it.id)}" data-match>
         <h3>${esc(it.title)}</h3>
         <p class="publication">${esc(it.venue)} · ${esc(it.year)}</p>${credit(it.authors)}
-        ${itemLinks(it)}</article>`).join('')}</section>`;
+        ${policyLinks(it)}</article>`).join('')}</section>`;
   }
   function toolsPage() {
     const entries = [...resources, ...papers.filter(it=>it.links?.Replication).map(it=>({
@@ -108,7 +122,7 @@
       description:[it.venue,it.year].filter(Boolean).join(', '), links:{'Replication files':it.links.Replication}
     }))];
     return title('Data & code') + entries.map(it => `<article class="split entry"><strong class="label">${esc(it.category)}</strong><div>
-      <h3>${esc(it.title)}</h3><p>${esc(it.description)}</p>
+      <h3>${it.paper && workIndex.has(it.paper) ? paperTitle(workIndex.get(it.paper),it.title) : esc(it.title)}</h3><p>${esc(it.description)}</p>
       ${linkRow({...it.links,...(it.paper ? {'Research details':workPath(it.paper)}:{})})}</div></article>`).join('');
   }
   function coverage() {
@@ -122,7 +136,7 @@
       return `<section class="press"><h2>${heading}</h2><p class="bio">${lead}</p>`+ids.map(id=>{
         const item=workIndex.get(id);
         if(!item) return '';
-        return `<article id="${commentary?'commentary-':''}${esc(id)}" class="press-group"><h3>${anchor(workPath(id),item.shortTitle||item.title)}</h3>
+        return `<article id="${commentary?'commentary-':''}${esc(id)}" class="press-group"><h3>${paperTitle(item,item.shortTitle||item.title,workPath(id))}</h3>
         ${items.filter(i=>i.work===id).map(it=>`<div class="clip">
           <div class="meta"><strong>${esc(it.outlet)}</strong>
           <time datetime="${esc(it.date)}">${new Date(it.date+'T12:00:00Z').toLocaleDateString('en-GB',{day:'numeric',month:'short',year:'numeric',timeZone:'UTC'})}</time></div>

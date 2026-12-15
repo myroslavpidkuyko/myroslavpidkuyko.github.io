@@ -41,6 +41,9 @@ For a different accent, change `--accent` in the theme to a six-digit colour suc
   "abstract": "A longer summary for the expandable section.",
   "links": {
     "Paper (PDF)": "papers/my-paper.pdf"
+  },
+  "editions": {
+    "Banco de España WP 1234": "papers/dt1234e.pdf"
   }
 }
 ```
@@ -48,7 +51,9 @@ For a different accent, change `--accent` in the theme to a six-digit colour suc
 - Choose `published`, `working`, `progress` or `earlier`. Move the same record when a paper is accepted to keep its links working. Use an empty authors string for solo work.
 - In [data/coauthors.js](data/coauthors.js), match each name exactly as written in a paper and enter an HTTPS link to the author’s personal page, institution or research profile. Separate co-authors with commas and a final “and”. Links appear on Research, Policy and in both CV formats. Unlisted names are displayed as plain text.
 - Add a numeric `featured` value to show a paper on the homepage. Lower numbers come first. Use `shortTitle` or `homeVenue` when you need a shorter label.
-- Add `Journal` or `Replication` to the links object with a full URL. Replication links also appear under Data & code.
+- Add `Journal` to `links` with the full DOI URL to make the title clickable. Leave it out while the paper is unpublished.
+- Use `Paper (PDF)` for the main manuscript and `editions` for official series versions. Use paths inside `papers/`. Each edition label gets “(PDF)” automatically. Omit an entry when there is no corresponding file.
+- Put a replication URL in `links.Replication` to show it on Data & code. Briefs and media have their own entries on Policy and Media.
 - Published work, working papers, work in progress and policy contributions feed the online CV and its PDF. Use `"cv": false` to omit a record. Earlier research stays in the archive.
 - To add a policy contribution, copy one record in the policy file. Use `related` to point to a research id. The policy page follows the order of the file.
 - To link press coverage to a publication or contribution, set `work` to the matching id in the media file. Use `Named in article` when the journalist names the researcher, `Report coverage` or `Survey coverage` for institutional findings, and `Research commentary` for analysis. Dates use YYYY-MM-DD. Article descriptions are in English. The language code describes the linked original.

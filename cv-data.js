@@ -12,7 +12,7 @@
   function works(data) {
     return data.filter(item => item.cv !== false).map(item => {
       const {title, authors, venue, year, status, links={}} = item;
-      const link = links.Journal || links['Paper (PDF)'] || Object.values(links)[0];
+      const link = links.Journal || links['Paper (PDF)'] || Object.values(item.editions||{})[0] || Object.values(links)[0];
       return {
         title, authors, date:year, link, detail:authors ? 'with ' + authors : '',
         note:[venue, status].filter(Boolean).join(' · ')
