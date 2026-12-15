@@ -110,7 +110,7 @@ window.PAPERS = [
     "finding": "Differences in spending patterns expose low-income households in Spain to higher inflation.",
     "abstract": "We combine the Spanish Household Budget Survey with changes in prices between 2006 and 2021 to construct household-level inflation rates. We document how inflation varies with income, household size and the age and education of the main earner.",
     "links": {
-      "Journal": "https://www.revistasice.com/index.php/ICE/article/view/7530",
+      "Journal": "https://doi.org/10.32796/ice.2022.929.7530",
       "Banco de España": "papers/inflation-spain.pdf"
     }
   },
