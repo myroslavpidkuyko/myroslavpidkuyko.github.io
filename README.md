@@ -1,1 +1,0 @@
-# myroslavpidkuyko.github.io

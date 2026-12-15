@@ -1,0 +1,17 @@
+/* Edit this file to restyle the whole website.
+   Use six-digit hex colours. The CV also uses ink, accent and muted. */
+:root {
+  --ink: #132f48;
+  --accent: #006961;
+  --text: #203849;
+  --muted: #495e6d;
+  --rule: #ccdada;
+  --paper: #ffffff;
+  --wash: #f0f6f5;
+  --on-accent: #ffffff;
+  --heading: "Lora", Georgia, serif;
+  --body: "Lato", Arial, sans-serif;
+  --width: 68rem;
+  --portrait-width: 17.4rem;
+  --type-size: 1.075rem;
+}
