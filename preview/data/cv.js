@@ -59,19 +59,19 @@ window.CV = {
           "2015",
           "Introduction to Dynamic Economic Models",
           "University of Zagreb, Croatia",
-          "teaching.html#dynmodels"
+          "cv.html#dynmodels"
         ],
         [
           "2015",
           "Introduction to Numerical Methods in Economics",
           "Zagreb School of Economics and Management, Croatia",
-          "teaching.html#numecon"
+          "cv.html#numecon"
         ],
         [
           "2014",
           "Financial Economics",
           "Ivan Franko National University of Lviv, Ukraine",
-          "teaching.html#finecon"
+          "cv.html#finecon"
         ]
       ]
     },

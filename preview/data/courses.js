@@ -1,4 +1,4 @@
-// Each key matches the end of a teaching.html link in cv.js.
+// Each key matches the end of a cv.html link in cv.js.
 window.COURSES = {
   "dynmodels": {
     "overview": "In this five-day workshop, students built a dynamic stochastic general equilibrium model in MATLAB and Dynare. They used it to compare the effects of monetary, technology and government spending shocks.",
