@@ -69,13 +69,36 @@
     const makeRow=it=>{
       const x=it.date?left+78:left;
       const rows=[];
-      function add(s,size,weight,color,link) {
+      // A name can wrap across two lines. Link just its characters on each line.
+      function add(s,size,weight,color,link,authors) {
         if(!s)return;
         type(size,weight,color);
-        for(const portion of doc.splitTextToSize(clean(s),right-x-2))rows.push({s:portion,size,weight,color,link,step:size*1.29});
+        const text=clean(s);
+        let cursor=0;
+        const byline=[];
+        if(authors) {
+          let start='with '.length;
+          for(const {text:name,url} of window.authorParts(authors)){
+            const end=start+clean(name).length;
+            if(url)byline.push({start,end,url});
+            start=end;
+          }
+        }
+        for(const portion of doc.splitTextToSize(text,right-x-2)) {
+          const regions=[];
+          const offset=text.indexOf(portion,cursor);
+          if(offset>=0){
+            for(const {start,end,url} of byline){
+              const a=Math.max(0,start-offset),b=Math.min(portion.length,end-offset);
+              if(a<b)regions.push({dx:doc.getTextWidth(portion.slice(0,a)),width:doc.getTextWidth(portion.slice(a,b)),url});
+            }
+            cursor=offset+portion.length;
+          }
+          rows.push({s:portion,size,weight,color,link,regions,step:size*1.29});
+        }
       }
       add(it.title,10.6,'bold',it.link?accent:ink,it.link);
-      add(it.detail,9.9,'normal',ink);
+      add(it.detail,9.9,'normal',ink,null,it.authors);
       add(it.note,9.45,'normal',muted);
       return {x,rows,height:rows.reduce((total,row)=>total+row.step,0)};
     };
@@ -90,7 +113,9 @@
         if(it.date){type(9.5,'normal',muted);line(String(it.date),left,y);}
         for(const row of block.rows){
           if(y>edge)nextPage();
-          type(row.size,row.weight,row.color);line(row.s,block.x,y,row.link);y+=row.step;
+          type(row.size,row.weight,row.color);line(row.s,block.x,y,row.link);
+          for(const r of row.regions)doc.link(block.x+r.dx,y-row.size,r.width,row.size+2,{url:r.url});
+          y+=row.step;
         }
         y+=6;
       }

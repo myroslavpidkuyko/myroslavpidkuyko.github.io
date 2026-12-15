@@ -13,6 +13,7 @@ The `academic-redesign` branch contains a standalone copy of the site. GitHub Pa
 | Name, homepage text, office, email and profiles | [data/profile.js](data/profile.js) |
 | Photo | Replace [portrait.jpg](portrait.jpg) or edit the portrait filename in the profile |
 | Publications, projects and featured research | [data/papers.js](data/papers.js) |
+| Co-author websites | [data/coauthors.js](data/coauthors.js) |
 | Policy contributions in their displayed order | [data/policy.js](data/policy.js) |
 | Press and research commentary | [data/media.js](data/media.js) |
 | Data and code resources | [data/resources.js](data/resources.js) |
@@ -45,6 +46,7 @@ For a different accent, change `--accent` in the theme to a six-digit colour suc
 ```
 
 - Choose `published`, `working`, `progress` or `earlier`. Move the same record when a paper is accepted to keep its links working. Use an empty authors string for solo work.
+- In [data/coauthors.js](data/coauthors.js), match each name exactly as written in a paper and enter an HTTPS link to the author’s personal page, institution or research profile. Separate co-authors with commas and a final “and”. Links appear on Research, Policy and in both CV formats. Unlisted names are displayed as plain text.
 - Add a numeric `featured` value to show a paper on the homepage. Lower numbers come first. Use `shortTitle` or `homeVenue` when you need a shorter label.
 - Add `Journal` or `Replication` to the links object with a full URL. Replication links also appear under Data & code.
 - Published work, working papers, work in progress and policy contributions feed the online CV and its PDF. Use `"cv": false` to omit a record. Earlier research stays in the archive.
