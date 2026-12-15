@@ -1,0 +1,36 @@
+// Both the screen and PDF render these same sections. Never retype paper titles here.
+(function () {
+  const {PROFILE:p, CV:c, PAPERS:papers, POLICY:policy} = window;
+  function rows(data) {
+    return data.map(([date, title, detail, note]) => ({date, title, detail, note}));
+  }
+  function works(data) {
+    return data.filter(item => item.cv !== false).map(item => {
+      const {title, authors, venue, year, status, links={}} = item;
+      const link = links.Journal || links['Paper (PDF)'] || Object.values(links)[0];
+      return {
+        title, date:year, link, detail:authors ? 'with ' + authors : '',
+        note:[venue, status].filter(Boolean).join(' · ')
+      };
+    });
+  }
+  const group = key => works(papers.filter(paper => paper.group === key));
+  const service = entries => entries.map(([title, detail]) => ({title, detail}));
+  const sections = [
+    ['Employment', rows(c.employment)],
+    ['Education', rows(c.education)],
+    ['Research interests', [{title:p.fields}]],
+    ['Publications and accepted papers', group('published')],
+    ['Working papers', group('working')],
+    ['Policy contributions', works(policy)],
+    ['Work in progress', group('progress')],
+    ...c.teaching.map(({role, courses}) => ['Teaching · ' + role,
+      courses.map(([date, title, detail, link]) => ({date, title, detail, link}))]),
+    ['Research experience', rows(c.research)],
+    ['Awards, scholarships and grants', rows(c.awards)],
+    ['Seminars and conferences', c.talks.map(([date, detail]) => ({date, detail}))],
+    ['Professional activities', service(c.service)],
+    ['Languages and computing', service(c.skills)]
+  ];
+  window.cvSections = sections.filter(([, items]) => items.length);
+})();
