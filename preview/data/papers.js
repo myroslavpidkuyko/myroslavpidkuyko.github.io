@@ -199,7 +199,7 @@ window.PAPERS = [
   },
   {
     "id": "child-endowment",
-    "group": "working",
+    "group": "earlier",
     "title": "Child Endowment and Human Capital Investment: Evidence from Ethiopia",
     "authors": "Liyousew G. Borga",
     "venue": "Working paper",
