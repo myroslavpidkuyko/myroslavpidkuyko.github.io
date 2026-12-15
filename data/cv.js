@@ -59,19 +59,19 @@ window.CV = {
           "2015",
           "Introduction to Dynamic Economic Models",
           "University of Zagreb, Croatia",
-          "https://sites.google.com/site/myroslavpidkuyko/teaching/dynmodels"
+          "cv.html#dynmodels"
         ],
         [
           "2015",
           "Introduction to Numerical Methods in Economics",
           "Zagreb School of Economics and Management, Croatia",
-          "https://sites.google.com/site/myroslavpidkuyko/teaching/numecon"
+          "cv.html#numecon"
         ],
         [
           "2014",
           "Financial Economics",
           "Ivan Franko National University of Lviv, Ukraine",
-          "https://sites.google.com/site/myroslavpidkuyko/teaching/finecon"
+          "cv.html#finecon"
         ]
       ]
     },

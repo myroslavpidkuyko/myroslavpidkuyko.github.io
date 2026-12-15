@@ -181,3 +181,9 @@ details[open]>summary:after{transform:rotate(225deg);margin-top:.42rem}
   summary:after{display:none}
   .cv-section>summary{font-size:14pt;padding:8pt 0}
 }
+
+.syllabus details{max-width:45rem;margin-top:.5rem}
+.syllabus p{margin-block:1rem}
+.syllabus ul{padding-left:1.2rem}
+.syllabus li{margin-block:.45rem}
+.syllabus .links{margin-top:.7rem}

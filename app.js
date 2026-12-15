@@ -36,7 +36,7 @@
   });
   document.addEventListener('click', e => { if (!mast.contains(e.target)) toggleMenu(false); });
   find('footer').innerHTML = `<div>© ${new Date().getFullYear()} ${esc(p.name)}<span class="location"> · ${esc(p.city)}</span></div>
-    ${linkRow({'Teaching archive':'teaching.html','Email':mail,'Google Scholar':p.scholar})}`;
+    ${linkRow({'Email':mail,'Google Scholar':p.scholar})}`;
   function home() {
     const featured = papers.filter(a=>a.featured).sort((a,b)=>a.featured-b.featured);
     return `<section class="intro">
@@ -64,6 +64,7 @@
     const links={...item.links};
     if (item.related) links['Related research']=workPath(item.related);
     if(media.some(m=>m.work===item.id && m.kind!=='Research commentary')) links['Media coverage']='media.html#'+item.id;
+    if(media.some(m=>m.work===item.id && m.kind==='Research commentary')) links['Commentary']='media.html#commentary-'+item.id;
     return linkRow(links);
   }
   function paper(item) {
@@ -73,7 +74,7 @@
       <h3>${esc(item.title)}</h3>${credit(item.authors)}
       ${item.finding?`<p class="finding">${esc(item.finding)}</p>`:''}
       ${itemLinks(item)}
-      ${item.abstract?`<details class="abstract"><summary>Abstract</summary><p>${esc(item.abstract)}</p></details>`:''}
+      ${item.abstract?`<details class="abstract"><summary>Research summary</summary><p>${esc(item.abstract)}</p></details>`:''}
     </article>`;
   }
   function search(label) {
@@ -111,7 +112,7 @@
   }
   function coverage() {
     const sections = [
-      ['Press coverage','Selected articles on my papers and on reports I contributed to. “Named author” marks articles that mention me by name.',false],
+      ['Press coverage','Articles are grouped by the paper or report they cover. “Named in article” means the journalist mentions me by name. The other articles cover findings from reports or surveys I contributed to.',false],
       ['Research commentary','Columns and analysis discussing the research, listed separately from press coverage.',true]
     ];
     return title('Media')+sections.map(([heading,lead,commentary])=>{
@@ -142,20 +143,34 @@
       <p>${esc(p.unit)} · ${esc(p.address.join(', '))}</p>${anchor(mail,p.email)}</div>
       <div class="heading-row cv-tools"><span>Updated ${esc(cv.updated)}</span><button class="plain" id="expand">Expand all sections</button></div>
       ${cvSections.map(([name,items],idx)=>`<details class="cv-section" ${idx<3?'open':''}>
-      <summary>${esc(name)}</summary>${items.map(row).join('')}</details>`).join('')}`;
+      <summary>${esc(name)}</summary>${items.map(it=>it.link?.startsWith("cv.html#")?course(it):row(it)).join('')}</details>`).join('')}`;
   }
-  function teaching() {
-    return title('Teaching') + cv.teaching.map(({role,courses})=>`<section class="collection"><h2>${esc(role)}</h2>
-      ${courses.map(([date,title,detail,link])=>row({date,title,detail,link})).join('')}</section>`).join('');
+  function course({date,title:name,detail,link}) {
+    const id=link?.split('#')[1];
+    const info=window.COURSES?.[id];
+    if(!info) return row({date,title:name,detail,link});
+    const list=items=>'<ul>'+items.map(t=>'<li>'+esc(t)+'</li>').join('')+'</ul>';
+    return `<article id="${esc(id)}" class="cv-row syllabus"><span class="year">${esc(date)}</span>
+      <div><strong>${esc(name)}</strong><div>${esc(detail)}</div>
+        <details><summary>Course outline</summary><p>${esc(info.overview)}</p>${list(info.topics)}
+        ${info.reading?'<strong>Reading</strong>'+list(info.reading):''}</details>
+        ${info.links?linkRow(info.links):''}
+      </div></article>`;
   }
   function contact() {
     return title('Contact')+`<div class="contact-grid"><section><h2>${esc(p.name)}</h2>
       <p>${esc(p.position)}<br>${anchor(p.unitUrl,p.unit)}<br>${esc(p.institution)}</p>
       ${anchor(mail,p.email)}${linkRow(profileLinks)}</section>
       <section><h2>Office</h2><address>${p.address.map(esc).join('<br>')}</address>
-      ${linkRow({'Curriculum vitae':'cv.html','Teaching archive':'teaching.html'})}</section></div>`;
+      ${linkRow({'Curriculum vitae':'cv.html','All links':'links.html'})}</section></div>`;
   }
-  const pages={index:home,research,policy:contributions,codes:toolsPage,media:coverage,cv:resume,teaching,contact,links:contact};
+  function links(){
+    return title('Links') +
+      `<div class="contact-grid"><section><h2>Profiles</h2>${linkRow(profileLinks)}
+      <p>${anchor(p.unitUrl,p.unit)}<br>${esc(p.institution)}</p></section>
+      <section><h2>Resources</h2>${linkRow({'Data & code':'codes.html','Curriculum vitae':'cv.html','Contact':'contact.html'})}</section></div>`;
+  }
+  const pages={index:home,research,policy:contributions,codes:toolsPage,media:coverage,cv:resume,contact,links};
   find('main').innerHTML=pages[page]();
   if (find('query')) {
     const query=find('query');
@@ -185,6 +200,10 @@
     if(id==='download' && page==='cv') { find(id).focus({preventScroll:true}); return; }
     const target=find(id);
     if(!target) return;
+    if(target.classList.contains('syllabus')){
+      target.closest('.cv-section').open=true;
+      target.querySelector('details').open=true;
+    }
     if(target.hidden && find('query')) find('reset').click();
     target.scrollIntoView({block:'start'});
   }

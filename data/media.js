@@ -5,7 +5,7 @@ window.MEDIA = [
     "date": "2026-11-19",
     "work": "cost-of-living",
     "title": "Who benefits from lower VAT on food and energy?",
-    "kind": "Named author",
+    "kind": "Named in article",
     "language": "es",
     "link": "https://www.infobae.com/espana/2026/11/19/bajar-el-iva-no-soluciona-el-problema-de-los-altos-precios-y-lo-dice-el-banco-de-espana-beneficia-a-jubilados-y-a-gente-con-patrimonio/"
   },
@@ -14,7 +14,7 @@ window.MEDIA = [
     "date": "2026-11-19",
     "work": "cost-of-living",
     "title": "VAT cuts and the distribution of fiscal relief",
-    "kind": "Named author",
+    "kind": "Named in article",
     "language": "es",
     "link": "https://elfolio.es/rebajas-del-iva-banco-de-espana/"
   },
@@ -73,13 +73,40 @@ window.MEDIA = [
     "link": "https://www.europapress.es/economia/finanzas-00340/noticia-solo-poblacion-posee-criptomonedas-mayoria-son-jovenes-banco-espana-20231114111458.html"
   },
   {
+    "outlet": "20minutos",
+    "date": "2023-11-14",
+    "work": "financial-knowledge",
+    "title": "How many adults answered all three financial literacy questions correctly?",
+    "kind": "Survey coverage",
+    "language": "es",
+    "link": "https://www.20minutos.es/lainformacion/consumo/-saben-los-espanoles-finanzas-personales-solo-19-conoce-que-es-inflacion-los-tipos-interes-diversificacion-riesgo-5189617/"
+  },
+  {
+    "outlet": "La Información · 20minutos",
+    "date": "2023-11-14",
+    "work": "financial-knowledge",
+    "title": "More personal loans and fewer mortgages in Spanish households",
+    "kind": "Survey coverage",
+    "language": "es",
+    "link": "https://www.20minutos.es/lainformacion/economia-y-finanzas/los-espanoles-cambian-sus-deudas-mas-prestamos-personales-menos-hipotecas-5275107/"
+  },
+  {
     "outlet": "Diario Abierto",
     "date": "2020-07-22",
     "work": "pandemic-workers",
     "title": "Households exposed to COVID-19 compared with those hit hardest in 2008",
-    "kind": "Named author",
+    "kind": "Named in article",
     "language": "es",
     "link": "https://www.diarioabierto.es/513158/el-banco-de-espana-cree-que-los-hogares-mas-expuestos-a-la-pandemia-son-menos-vulnerables-que-en-2008"
+  },
+  {
+    "outlet": "Merca2",
+    "date": "2020-07-22",
+    "work": "pandemic-workers",
+    "title": "Household income diversification and financial vulnerability in two recessions",
+    "kind": "Report findings",
+    "language": "es",
+    "link": "https://www.merca2.es/2020/07/22/hogares-menos-vulnerables-2008-bde-413105/"
   },
   {
     "outlet": "Cinco Días",
@@ -134,6 +161,15 @@ window.MEDIA = [
     "kind": "Report coverage",
     "language": "es",
     "link": "https://observatorioinmobiliario.es/noticias/coyuntura-sectorial/el-banco-de-espana-aboga-por-intervenir-el-mercado-de-alquiler-en-colaboracion-con-el-sector-privado/"
+  },
+  {
+    "outlet": "elDiario.es",
+    "date": "2020-05-22",
+    "work": "housing-market",
+    "title": "Affordable rental housing and the public response to the pandemic",
+    "kind": "Report coverage",
+    "language": "es",
+    "link": "https://www.eldiario.es/sociedad/ultima-hora-coronavirus-mundo-espana_6_1108630_1047799.html"
   },
   {
     "outlet": "VoxEU · CEPR",
