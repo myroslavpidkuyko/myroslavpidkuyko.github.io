@@ -1,0 +1,55 @@
+name: Check public replication data and import the two policy briefs
+on:
+  push:
+    branches: [academic-redesign]
+    paths: ['.github/workflows/check-publications.yml']
+permissions:
+  contents: write
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262
+      - name: Confirm the public Dataverse record
+        run: |
+          python3 - <<'PY'
+          import json, urllib.request as web
+          for url in [
+              'https://dataverse.harvard.edu/api/datasets/:persistentId/?persistentId=doi:10.7910/DVN/EEOQFC',
+              'https://api.datacite.org/dois/10.7910/DVN/EEOQFC']:
+              try:
+                  with web.urlopen(url,timeout=12) as res: data=json.load(res)['data']
+                  if 'latestVersion' in data:
+                      v=data['latestVersion']
+                      print('Published version',v['versionState'],len(v['files']),'files')
+                      print('Record',data['persistentUrl'],v['metadataBlocks']['citation']['fields'][0]['value'])
+                      print([f['label'] for f in v['files']][:8])
+                  else:
+                      print('DataCite',data['attributes']['titles'],data['attributes']['url'])
+              except Exception as exc:
+                  print('Repository service response',str(exc)[:150])
+          PY
+      - name: Check both SUERF documents before committing them
+        run: |
+          set -e
+          if ! command -v pdftotext >/dev/null; then sudo apt-get -qq update && sudo apt-get install -y -qq poppler-utils; fi
+          curl --retry 2 -fsSL --max-time 40 'https://www.suerf.org/wp-content/uploads/2024/03/SUERF-Policy-Brief-822_Amores-et-al.pdf' -o papers/suerf-822.pdf
+          pdftotext -f 1 -l 1 papers/suerf-822.pdf - > /tmp/cover-822
+          grep -qi 'Pidkuyko' /tmp/cover-822
+          grep -q '822' /tmp/cover-822
+          grep -qi 'Inflation' /tmp/cover-822
+          pdfinfo papers/suerf-822.pdf | grep -E '^Pages|^File size'
+          curl --retry 2 -fsSL --max-time 40 'https://www.suerf.org/wp-content/uploads/2025/03/SUERF-Policy-Brief-1105_Basso_Pidkuyko_Rachedi.pdf' -o papers/suerf-1105.pdf
+          pdftotext -f 1 -l 1 papers/suerf-1105.pdf - > /tmp/cover-1105
+          grep -qi 'Pidkuyko' /tmp/cover-1105
+          grep -q '1105' /tmp/cover-1105
+          grep -qi 'Opening the Black Box' /tmp/cover-1105
+          pdfinfo papers/suerf-1105.pdf | grep -E '^Pages|^File size'
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -- papers/suerf-822.pdf papers/suerf-1105.pdf
+          if ! git diff --cached --quiet; then
+            git commit -m "Host SUERF Policy Briefs 822 and 1105 with the research papers"
+            git push origin HEAD:refs/heads/academic-redesign
+          fi
