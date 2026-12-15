@@ -92,6 +92,8 @@ summary{list-style:none;color:var(--accent);font-size:1rem;font-weight:700;displ
 summary::-webkit-details-marker{display:none}
 summary:after{content:"";width:.43rem;height:.43rem;border:solid currentColor;border-width:0 1.6px 1.6px 0;transform:rotate(45deg);margin:0 .2rem .25rem .12rem;flex-shrink:0}
 details[open]>summary:after{transform:rotate(225deg);margin-top:.42rem}
+.coauthor{font-weight:400;text-decoration-color:var(--rule);text-underline-offset:.18em}
+.coauthor:hover,.coauthor:focus-visible{text-decoration-color:currentColor}
 .authors summary{font-weight:400;color:var(--muted)}
 .abstract{margin-top:.85rem}
 .abstract p{border-left:3px solid var(--accent);background:var(--wash);padding:1.05rem 1.3rem;max-width:79ch;margin-top:.5rem}

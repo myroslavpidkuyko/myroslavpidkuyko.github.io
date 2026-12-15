@@ -15,6 +15,7 @@ window.PAPERS = [
     "links": {
       "Journal": "https://doi.org/10.1086/745265",
       "Paper (PDF)": "papers/taxing-consumption.pdf",
+      "Replication": "https://doi.org/10.7910/DVN/EEOQFC",
       "Working paper": "https://doi.org/10.53479/34646",
       "Earlier draft": "papers/taxing-consumption-2023.pdf"
     }
@@ -46,9 +47,9 @@ window.PAPERS = [
     "abstract": "Using household expenditure data and microsimulation, we compare Germany, France, Italy, Spain, Portugal and Greece. The distribution of losses depends on what households buy and on national price increases. Broad measures cushioned losses but absorbed substantial fiscal resources because they also benefited better-off households.",
     "links": {
       "Journal": "https://doi.org/10.1111/roiw.12713",
-      "Policy brief": "https://www.suerf.org/publications/suerf-policy-notes-and-briefs/inflation-fiscal-policy-and-inequality/",
       "ECB paper": "papers/inflation-ecb.pdf",
-      "Banco de España": "papers/inflation-bde.pdf"
+      "Banco de España": "papers/inflation-bde.pdf",
+      "SUERF brief 822 (PDF)": "papers/suerf-822.pdf"
     }
   },
   {
@@ -110,7 +111,7 @@ window.PAPERS = [
     "finding": "Differences in spending patterns expose low-income households in Spain to higher inflation.",
     "abstract": "We combine the Spanish Household Budget Survey with changes in prices between 2006 and 2021 to construct household-level inflation rates. We document how inflation varies with income, household size and the age and education of the main earner.",
     "links": {
-      "Journal": "https://www.revistasice.com/index.php/ICE/article/view/7530",
+      "Journal": "https://doi.org/10.32796/ice.2022.929.7530",
       "Banco de España": "papers/inflation-spain.pdf"
     }
   },
@@ -163,7 +164,8 @@ window.PAPERS = [
     "abstract": "We study the productivity of different forms of public capital in a New Keynesian model. Treating investment as a single category understates the contribution of public capital to private output. Accounting for the composition of investment roughly doubles both the optimal level of investment and the output multiplier in the model.",
     "links": {
       "Paper (PDF)": "papers/public-investment.pdf",
-      "Banco de España": "https://doi.org/10.53479/38897"
+      "Banco de España": "https://doi.org/10.53479/38897",
+      "SUERF brief 1105 (PDF)": "papers/suerf-1105.pdf"
     }
   },
   {

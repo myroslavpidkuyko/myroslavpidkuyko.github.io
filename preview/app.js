@@ -54,11 +54,14 @@
       <div><h3>${anchor(workPath(it.id), it.shortTitle||it.title)}</h3>
       <p>${esc(it.finding)}</p></div></article>`).join('')}</section>`;
   }
+  function authorNames(authors) {
+    return window.authorParts(authors).map(({text,url})=>anchor(url,text,'coauthor')).join('');
+  }
   function credit(authors) {
     if (!authors) return '';
-    if (authors.length<158) return `<p class="authors">with ${esc(authors)}</p>`;
+    if (authors.length<158) return `<p class="authors">with ${authorNames(authors)}</p>`;
     return `<details class="authors"><summary>with ${esc(authors.split(',')[0])} and co-authors</summary>
-      <p>${esc(authors)}</p></details>`;
+      <p>${authorNames(authors)}</p></details>`;
   }
   function itemLinks(item) {
     const links={...item.links};
@@ -132,7 +135,7 @@
   function row(it) {
     return `<div class="cv-row"><div class="year">${esc(it.date)}</div><div>
       ${it.title?`<strong>${it.link?anchor(it.link,it.title):esc(it.title)}</strong>`:''}
-      ${it.detail?`<div>${esc(it.detail)}</div>`:''}
+      ${it.detail?`<div>${it.authors ? 'with '+authorNames(it.authors) : esc(it.detail)}</div>`:''}
       ${it.note?`<div class="cv-note">${esc(it.note)}</div>`:''}</div></div>`;
   }
   function resume() {

@@ -1,6 +1,11 @@
 // Both the screen and PDF render these same sections. Never retype paper titles here.
 (function () {
   const {PROFILE:p, CV:c, PAPERS:papers, POLICY:policy} = window;
+  // Keep the original separators intact on the site and in the PDF.
+  window.authorParts = authors => authors.split(/(,\s*(?:and )?| and )/).map((text,index) => {
+    const url = index % 2 === 0 ? window.COAUTHORS?.[text] : null;
+    return {text, url:typeof url==='string' && /^https:\/\//.test(url) ? url : null};
+  });
   function rows(data) {
     return data.map(([date, title, detail, note]) => ({date, title, detail, note}));
   }
@@ -9,7 +14,7 @@
       const {title, authors, venue, year, status, links={}} = item;
       const link = links.Journal || links['Paper (PDF)'] || Object.values(links)[0];
       return {
-        title, date:year, link, detail:authors ? 'with ' + authors : '',
+        title, authors, date:year, link, detail:authors ? 'with ' + authors : '',
         note:[venue, status].filter(Boolean).join(' · ')
       };
     });
