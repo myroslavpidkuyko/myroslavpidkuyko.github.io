@@ -1,0 +1,26 @@
+name: Import verified public PDFs and portrait
+on:
+  push:
+    branches: [academic-redesign]
+    paths: ['.github/workflows/import-public-files.yml']
+permissions:
+  contents: write
+jobs:
+  import:
+    if: github.repository == 'myroslavpidkuyko/myroslavpidkuyko.github.io'
+    runs-on: ubuntu-latest
+    timeout-minutes: 8
+    steps:
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262
+      - name: Download the published files and validate their contents
+        run: python3 tools/import-public-files.py
+      - name: Add only verified public documents to the design branch
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          if test -f portrait.jpg; then git add -- portrait.jpg; fi
+          if test -d papers; then git add -- papers/*.pdf; fi
+          if ! git diff --cached --quiet; then
+            git commit -m "Import public papers and current author portrait"
+            git push origin HEAD:refs/heads/academic-redesign
+          fi
