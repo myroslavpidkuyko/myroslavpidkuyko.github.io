@@ -18,7 +18,7 @@ window.COAUTHORS = {
   "Chrysa Leventi": "",
   "Clodomiro Ferreira": "https://clodoff.github.io/",
   "David Cornille": "",
-  "Emanuele Dicarlo": "https://sites.google.com/view/emanueledicarlo/home",
+  "Emanuele Dicarlo": "",
   "Ernesto Villanueva": "https://sites.google.com/site/ernestovillanuevaecon/",
   "Esteban García-Miralles": "https://sites.google.com/view/esteban-garcia-miralles/home",
   "Florian Henne": "",

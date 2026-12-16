@@ -181,12 +181,22 @@ window.MEDIA = [
     "link": "https://cepr.org/voxeu/columns/fiscal-drag-europe-how-inflation-quietly-affecting-public-revenue"
   },
   {
-    "outlet": "Funcas",
-    "date": "2023-12-05",
-    "work": "financial-knowledge",
-    "title": "An assessment of financial literacy in Spain",
+    "outlet": "SUERF Policy Brief No. 1105",
+    "date": "2025-03-07",
+    "work": "public-investment",
+    "title": "Opening the Black Box: Aggregate Implications of Public Investment Heterogeneity",
     "kind": "Research commentary",
-    "language": "es",
-    "link": "https://www.funcas.es/odf/la-educacion-financiera-de-los-espanoles-a-examen-encuesta-de-competencias-financieras/"
-  }
+    "language": "en",
+    "link": "https://www.suerf.org/publications/suerf-policy-notes-and-briefs/opening-the-black-box-aggregate-implications-of-public-investment-heterogeneity/"
+  },
+  {
+    "outlet": "SUERF Policy Brief No. 822",
+    "date": "2024-03-14",
+    "work": "inflation-europe",
+    "title": "Inflation, fiscal policy and inequality",
+    "kind": "Research commentary",
+    "language": "en",
+    "link": "https://www.suerf.org/publications/suerf-policy-notes-and-briefs/inflation-fiscal-policy-and-inequality/"
+  },
+
 ];

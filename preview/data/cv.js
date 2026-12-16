@@ -23,7 +23,7 @@ window.CV = {
       "2015–2019",
       "PhD in Economics",
       "University of Manchester, UK",
-      "Dissertation “Housing, Durable Consumption, and Asset Prices” · Supervisors Raffaele Rossi and Klaus Reiner Schenk-Hoppé"
+      "Dissertation “Housing, Durable Consumption, and Asset Prices” · Supervisors: Raffaele Rossi and Klaus Reiner Schenk-Hoppé"
     ],
     [
       "2011–2013",
@@ -218,7 +218,7 @@ window.CV = {
   "talks": [
     [
       "2026",
-      "EEA-ESEM, Dublin, Ireland · CEF Conference, Venice, Italy · 2nd Athens Workshop in International Economics, Athens, Greece"
+      "Latvijas Banka, Latvia · The EFF: More than 20 years of research experience and the way forward, Madrid, Spain · EEA-ESEM, Dublin, Ireland · CEF Conference, Venice, Italy · 2nd Athens Workshop in International Economics, Athens, Greece"
     ],
     [
       "2025",
@@ -264,7 +264,7 @@ window.CV = {
   "service": [
     [
       "Refereeing",
-      "Review of Economic Dynamics, Economic Journal, European Economic Review, Journal of Economic Dynamics and Control, Manchester School, Macroeconomic Dynamics, PLOS ONE"
+      "Review of Economic Studies, Review of Economic Dybamics, Economic Journal, European Economic Review, Journal of Economic Dynamics and Control, Manchester School, Macroeconomic Dynamics, PLOS ONE"
     ],
     [
       "University service",

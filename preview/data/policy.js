@@ -1,18 +1,6 @@
 // Each record supplies both the Policy page and the CV. An optional related field links to an id in papers.js.
 window.POLICY = [
   {
-    "id": "suerf-1105",
-    "year": "2025",
-    "title": "Opening the Black Box: Aggregate Implications of Public Investment Heterogeneity",
-    "venue": "SUERF Policy Brief No. 1105",
-    "authors": "Henrique S. Basso and Omar Rachedi",
-    "links": {
-      "PDF": "papers/suerf-1105.pdf",
-      "SUERF": "https://www.suerf.org/publications/suerf-policy-notes-and-briefs/opening-the-black-box-aggregate-implications-of-public-investment-heterogeneity/"
-    },
-    "related": "public-investment"
-  },
-  {
     "id": "housing-affordability",
     "year": "2024",
     "title": "An Analysis of Alternative Public Policies to Reduce the Problems of Housing Affordability",
@@ -35,18 +23,6 @@ window.POLICY = [
     }
   },
   {
-    "id": "suerf-822",
-    "year": "2024",
-    "title": "Inflation, Fiscal Policy and Inequality",
-    "venue": "SUERF Policy Brief No. 822",
-    "authors": "Antonio F. Amores, Henrique S. Basso, Johannes Simeon Bischl, Paola de Agostini, Silvia De Poli, Emanuele Dicarlo, Maria Flevotomou, Maximilian Freier, Sofia Maier, Esteban García-Miralles, Mattia Ricci, and Sara Riscado",
-    "links": {
-      "PDF": "papers/suerf-822.pdf",
-      "SUERF": "https://www.suerf.org/publications/suerf-policy-notes-and-briefs/inflation-fiscal-policy-and-inequality/"
-    },
-    "related": "inflation-europe"
-  },
-  {
     "id": "financial-knowledge",
     "year": "2023",
     "title": "Survey of Financial Competences 2021: Main Results and Changes Since 2016",
@@ -66,7 +42,7 @@ window.POLICY = [
     "links": {
       "ECB paper (PDF)": "papers/inflation-ecb.pdf",
       "Banco de España (PDF)": "papers/inflation-bde.pdf",
-      "SUERF brief 822 (PDF)": "papers/suerf-822.pdf"
+      "SUERF Policy Brief No. 822 (PDF)": "papers/suerf-822.pdf"
     },
     "related": "inflation-europe"
   },
@@ -108,7 +84,7 @@ window.POLICY = [
     "year": "2022",
     "title": "Analysis of Labor Flows and Consumption in Spain During COVID-19",
     "venue": "Banco de España Occasional Paper 2202",
-    "authors": "Piluca Alvargonzález, Marina Gómez, Carmen Martínez-Carrascal and Ernesto Villanueva",
+    "authors": "Piluca Alvargonzález, Marina Gómez-García, Carmen Martínez-Carrascal and Ernesto Villanueva",
     "links": {
       "PDF": "papers/labour-flows.pdf"
     }
@@ -132,7 +108,8 @@ window.POLICY = [
     "links": {
       "English (PDF)": "papers/housing-market.pdf",
       "Español (PDF)": "papers/housing-market-es.pdf"
-    }
+    },
+    "related": "housing-bust"
   },
   {
     "id": "pandemic-workers",

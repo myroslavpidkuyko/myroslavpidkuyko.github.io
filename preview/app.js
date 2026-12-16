@@ -89,7 +89,7 @@
       <h3>${paperTitle(item)}</h3>${credit(item.authors)}
       ${item.finding?`<p class="finding">${esc(item.finding)}</p>`:''}
       ${paperDownloads(item)}
-      ${item.abstract?`<details class="abstract"><summary>Research summary</summary><p>${esc(item.abstract)}</p></details>`:''}
+      ${item.abstract?`<details class="abstract"><summary>Abstract</summary><p>${esc(item.abstract)}</p></details>`:''}
     </article>`;
   }
   function search(label) {
@@ -127,8 +127,8 @@
   }
   function coverage() {
     const sections = [
-      ['Press coverage','Articles are grouped by the paper or report they cover. “Named in article” means the journalist mentions me by name. The other articles cover findings from reports or surveys I contributed to.',false],
-      ['Research commentary','Columns and analysis discussing the research, listed separately from press coverage.',true]
+      ['Press coverage','',false],
+      ['Policy briefs','',true]
     ];
     return title('Media')+sections.map(([heading,lead,commentary])=>{
       const items=media.filter(it=>(it.kind==='Research commentary')===commentary);

@@ -8,7 +8,7 @@ window.PROFILE = {
   "city": "Seville, Spain",
   "intro": "I study how taxes, benefits and housing policies shape household spending and saving over the life cycle.",
   "bio": "I work in the Fiscal Policy Analysis Unit in Seville and am on leave from the Banco de España. I hold a PhD in Economics from the University of Manchester.",
-  "email": "myroslav.pidkuyko@ec.europa.eu",
+  "email": "myroslav.pidkuyko [at] ec.europa.eu",
   "address": [
     "Edificio Expo",
     "Calle Inca Garcilaso 3",
