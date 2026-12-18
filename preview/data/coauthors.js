@@ -64,7 +64,7 @@ window.COAUTHORS = {
   "Pedro Javier Martínez-Valero": "",
   "Pilar Alvargonzález": "",
   "Piluca Alvargonzález": "",
-  "Raffaele Rossi": "https://sites.google.com/view/raffaelerossi/home",
+  "Raffaele Rossi": "https://raffaelerossi.org",
   "Rocío Fernández-Bastidas": "https://sites.google.com/view/rociofernandezbastidas",
   "Sabina de la Cal": "",
   "Sara Izquierdo": "",
